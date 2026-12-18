@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     'İzel Toplu hakkında — eğitim, klinik deneyim, yaklaşım ve çalışma felsefesi.',
 };
 
-const PORTRAIT_SRC = '/images/portrait/newphoto.jpeg';
+const PORTRAIT_SRC = '/images/portrait/Izel_photo.jpeg';
 
 const APPROACH_POINTS = [
   'Kanıta dayalı, güncel yöntemlerle desteklenen terapi süreçleri.',

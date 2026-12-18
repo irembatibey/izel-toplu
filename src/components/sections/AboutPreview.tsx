@@ -5,7 +5,7 @@ import { SectionHeading } from '@/components/common/SectionHeading';
 import { Button } from '@/components/common/Button';
 import { Reveal } from '@/components/common/Reveal';
 
-const PORTRAIT_SRC = '/images/portrait/newphoto.jpeg';
+const PORTRAIT_SRC = '/images/portrait/Izel_photo.jpeg';
 
 export function AboutPreview() {
   return (
